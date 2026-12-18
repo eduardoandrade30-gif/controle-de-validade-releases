@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/eduardoandrade30-gif/controle-de-validade-releases/releases/download/v0.2.0/ControleDeValidade-0.2.0.apk",
+  "sha256": "6fb9ffef8867586dbfb9a8c72aa1d0b8a74a392bd96ff6823589a56c6151e965",
+  "notes": "Data automática: digite só os números que as barras entram sozinhas, com calendário e atalhos Hoje/Amanhã/+7 dias.\nVoz revisada: tocar no microfone mostra Ouvindo na hora, com o que está sendo ouvido na tela e saída fácil se der erro.\nAtualização automática: o aplicativo avisa quando houver versão nova."
+}
