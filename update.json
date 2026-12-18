@@ -1,7 +1,1 @@
-{
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "apkUrl": "https://github.com/eduardoandrade30-gif/controle-de-validade-releases/releases/download/v0.2.0/ControleDeValidade-0.2.0.apk",
-  "sha256": "6fb9ffef8867586dbfb9a8c72aa1d0b8a74a392bd96ff6823589a56c6151e965",
-  "notes": "Data automática: digite só os números que as barras entram sozinhas, com calendário e atalhos Hoje/Amanhã/+7 dias.\nVoz revisada: tocar no microfone mostra Ouvindo na hora, com o que está sendo ouvido na tela e saída fácil se der erro.\nAtualização automática: o aplicativo avisa quando houver versão nova."
-}
+{"apkUrl":"https://github.com/eduardoandrade30-gif/controle-de-validade-releases/releases/download/v0.3.0/ControleDeValidade-0.3.0.apk","notes":"As 5 melhorias aprovadas:\nRegra de preparo: cadastre molho aberto = 3 dias e a validade entra sozinha.\nConferência guiada: botão Conferir leva setor por setor, do que vence primeiro.\nBaixa parcial: usou metade, baixa só a metade e o resto continua alertando.\nValor em risco: com o valor preenchido, a tela mostra quantos reais estão vencendo.\nBackup automático todo dia, com exportar/importar e restaurar em 1 toque.","sha256":"e23f19431ffa6be18816a84167e0433fdf0ec0144468ee0672a5d3ef752ca8fa","versionCode":3,"versionName":"0.3.0"}
